@@ -1,7 +1,7 @@
 # Python Practical – Semester 3
 
-**Name:** Sonu Kumar Mahto <br>
-**Roll Number:** Ru-26-02873<br>
+**Name:** Amrit <br>
+**Roll Number:** Ru-26-02980<br>
 **Course:** Problem Solving Using Python Programming
 
 ## Attempted Questions (2 per Unit)
